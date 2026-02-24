@@ -4,22 +4,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Evaluador de Números</title>
-    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Evaluador de Números</h1>
-    
-    <input type="text" id="numeroInput" placeholder="Ingresa un número">
-    <button id="btnEvaluar">Evaluar</button>
-    <button id="btnLimpiar">Limpiar</button>
-    
-    <div id="resultado"></div>
-    
-    <h3>Historial:</h3>
-    <ul id="historial"></ul>
-    
-    <p>Números evaluados: <span id="contador">0</span></p>
-    <p>Número mayor: <span id="numeroMayor">-</span></p>
+    <div class="container">
+        <h1>Evaluar Números</h1>
+        
+        <div class="grid-container">
+            <!-- Panel Izquierdo -->
+            <div class="left-panel">
+                <div class="input-group">
+                    <input type="text" id="numeroInput" placeholder="Ingresa un número">
+                </div>
+                
+                <div class="button-group">
+                    <button id="btnEvaluar">Evaluar</button>
+                    <button id="btnLimpiar">Limpiar</button>
+                </div>
+                
+                <div class="resultado-container">
+                    <div id="resultado"></div>
+                </div>
+            </div>
+            
+            <!-- Panel Derecho -->
+            <div class="right-panel">
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <span class="stat-label">Números evaluados:</span>
+                        <span class="stat-value" id="contador">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Número mayor:</span>
+                        <span class="stat-value" id="numeroMayor">-</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Historial (ocupa todo el ancho) -->
+            <div class="historial-container">
+                <div class="historial-header">
+                    <h3>Historial de números</h3>
+                    <span class="historial-count" id="totalCount">0 evaluados</span>
+                </div>
+                
+                <div class="table-container">
+                    <div class="historial-row header">
+                      <div class="row-value">Número</div>
+                    </div>
+                    <div id="historial"></div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>

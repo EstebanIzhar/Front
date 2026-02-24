@@ -43,18 +43,36 @@ document.getElementById("btnEvaluar").onclick = function() {
     
     // Guardar en historial
     numerosEvaluados.push(numero);
-    let li = document.createElement("li");
-    li.innerHTML = numero;
-    document.getElementById("historial").appendChild(li);
+    
+    // Crear fila de tabla
+    let row = document.createElement("div");
+    row.className = "historial-row";
+    
+    let numberCell = document.createElement("div");
+    numberCell.className = "row-number";
+    numberCell.innerHTML = numerosEvaluados.length;
+    
+    let valueCell = document.createElement("div");
+    valueCell.className = "row-value";
+    valueCell.innerHTML = numero;
+    
+    row.appendChild(numberCell);
+    row.appendChild(valueCell);
+    
+    document.getElementById("historial").appendChild(row);
     
     // Actualizar contador
     document.getElementById("contador").innerHTML = numerosEvaluados.length;
+    document.getElementById("totalCount").innerHTML = numerosEvaluados.length + " evaluados";
     
     // Actualizar número mayor
     if (numero > mayorNumero) {
         mayorNumero = numero;
         document.getElementById("numeroMayor").innerHTML = mayorNumero;
     }
+    
+    // Limpiar input
+    document.getElementById("numeroInput").value = "";
 }
 
 // Botón Limpiar
@@ -64,6 +82,7 @@ document.getElementById("btnLimpiar").onclick = function() {
     document.getElementById("historial").innerHTML = "";
     document.getElementById("contador").innerHTML = "0";
     document.getElementById("numeroMayor").innerHTML = "-";
+    document.getElementById("totalCount").innerHTML = "0 evaluados";
     
     numerosEvaluados = [];
     mayorNumero = -Infinity;
