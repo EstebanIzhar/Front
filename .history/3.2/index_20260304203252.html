@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Clases y Herencia en JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        Actividad: Clases, Herencia y Sobrescritura en JavaScript
+    </header>
+
+    <div class="container">
+
+        <h1>Investigación Teórica</h1>
+
+        <table class="tabla-investigacion">
+
+            <thead>
+                <tr>
+                    <th>Concepto</th>
+                    <th>Explicación</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Clase en JavaScript</td>
+                    <td>
+                        Una clase en JavaScript es una estructura utilizada para crear objetos que comparten
+                        propiedades y métodos. Las clases permiten organizar mejor el código y aplicar
+                        principios de programación orientada a objetos. A partir de una clase se pueden crear
+                        múltiples instancias que funcionan como objetos individuales, pero que comparten la
+                        misma estructura definida en la clase.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Herencia (extends)</td>
+                    <td>
+                        La herencia permite que una clase nueva pueda reutilizar propiedades y métodos de
+                        otra clase existente. En JavaScript se utiliza la palabra clave <strong>extends</strong>
+                        para indicar que una clase hija hereda de una clase padre. Esto facilita reutilizar
+                        código y crear programas más organizados, evitando repetir las mismas funciones.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Sobrescritura de métodos</td>
+                    <td>
+                        La sobrescritura de métodos ocurre cuando una clase hija define un método con el
+                        mismo nombre que uno existente en la clase padre, pero cambiando su comportamiento.
+                        Esto permite modificar o ampliar la funcionalidad heredada para adaptarla a nuevas
+                        necesidades dentro del programa.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Uso de super()</td>
+                    <td>
+                        El método <strong>super()</strong> se utiliza dentro del constructor de una clase hija
+                        para llamar al constructor de la clase padre. Esto permite inicializar las propiedades
+                        heredadas antes de agregar nuevos atributos propios de la clase hija. Es necesario
+                        cuando se trabaja con herencia en JavaScript.
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <h3>Fuentes</h3>
+
+        <ul>
+            <li>MDN Web Docs – Clases en JavaScript
+                https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Classes</li>
+
+            <li>JavaScript.info – Clases y Herencia
+                https://es.javascript.info/class</li>
+        </ul>
+
+        <hr>
+
+        <h1>Resultado</h1>
+
+        <button id="mostrar" onclick="mostrarProducto()">
+            Mostrar Producto Electrónico
+        </button>
+
+        <p id="resultado"></p>
+
+    </div>
+
+    <script src="clases.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Actividad Clases en JavaScript</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<h1>Actividad: Clases y Herencia en JavaScript</h1>
+
+<section class="investigacion">
+<h2>Investigación Teórica</h2>
+
+<p>
+En JavaScript, una clase es una estructura que permite crear objetos con
+propiedades y métodos definidos. Las clases facilitan la organización del
+código y permiten aplicar principios de la programación orientada a objetos.
+A partir de una clase se pueden crear múltiples instancias que comparten la
+misma estructura pero contienen datos diferentes.
+</p>
+
+<p>
+La herencia en JavaScript se implementa mediante la palabra clave
+<em>extends</em>. Este mecanismo permite que una clase hija herede atributos y
+métodos de una clase padre. Gracias a la herencia es posible reutilizar código
+y crear estructuras más organizadas, ya que una clase especializada puede
+ampliar el comportamiento de otra sin necesidad de volver a escribir todo el
+código.
+</p>
+
+<p>
+La sobrescritura de métodos (override) ocurre cuando una clase hija define un
+método con el mismo nombre que uno existente en la clase padre, pero con un
+comportamiento diferente. Esto permite adaptar o ampliar la funcionalidad de
+los métodos heredados según las necesidades de la clase derivada.
+</p>
+
+<p>
+El método <strong>super()</strong> se utiliza dentro del constructor de una
+clase hija para llamar al constructor de la clase padre. De esta forma se
+pueden inicializar correctamente los atributos heredados antes de agregar
+nuevas propiedades propias de la clase hija.
+</p>
+
+<h3>Fuentes</h3>
+
+<ul>
+<li>
+Mozilla Developer Network (MDN) – Clases en JavaScript  
+https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Classes
+</li>
+
+<li>
+JavaScript.info – Clases y herencia  
+https://es.javascript.info/class
+</li>
+</ul>
+
+</section>
+
+
+<section class="resultado">
+
+<h2>Resultado</h2>
+
+<div class="tarjeta">
+
+<button onclick="mostrarProducto()">
+Mostrar Producto Electrónico
+</button>
+
+<p id="resultado"></p>
+
+</div>
+
+</section>
+
+<script src="clases.js"></script>
+
+</body>
+</html>
